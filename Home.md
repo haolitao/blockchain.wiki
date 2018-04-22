@@ -2,6 +2,7 @@ Welcome to the blockchain wiki!
 
 
 # TODO
+https://zhuanlan.zhihu.com/p/27891556
 https://grisha.org/blog/2018/01/23/explaining-proof-of-work/
 
 # Think
